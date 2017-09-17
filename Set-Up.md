@@ -9,6 +9,7 @@ export REACT_APP_FIREBASE_API_KEY="auth-token-value"
 export REACT_APP_FIREBASE_AUTH_DOMAIN="film-indy.firebaseapp.com"
 export REACT_APP_FIREBASE_DATABASE_URL="https://film-indy.firebaseio.com"
 export REACT_APP_FIREBASE_PROJECT_ID="film-indy"
+export REACT_APP_FIREBASE_STORAGE_BUCKET="film-indy.appspot.com"
 ```
 
 source (.zshrc/.bashrc)
