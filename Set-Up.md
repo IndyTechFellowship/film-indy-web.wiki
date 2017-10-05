@@ -10,6 +10,9 @@ export REACT_APP_FIREBASE_AUTH_DOMAIN="film-indy.firebaseapp.com"
 export REACT_APP_FIREBASE_DATABASE_URL="https://film-indy.firebaseio.com"
 export REACT_APP_FIREBASE_PROJECT_ID="film-indy"
 export REACT_APP_FIREBASE_STORAGE_BUCKET="film-indy.appspot.com"
+export REACT_APP_ALGOLIA_APP_ID="AP00SQB8HF"
+export REACT_APP_ALGOLIA_ADMIN_KEY="go-to-agolia-website-for-this"
+export REACT_APP_ALGOLIA_SEARCH_KEY="go-to-agolia-website-for-this"
 ```
 
 source (.zshrc/.bashrc)
